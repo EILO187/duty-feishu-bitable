@@ -1,0 +1,16 @@
+﻿{
+  "name": "duty-feishu-bitable",
+  "version": "1.0.0",
+  "description": "周六值班报名系统 - 飞书多维表格版（Zeabur 部署）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["feishu", "bitable", "duty", "signup", "zeabur"],
+  "author": "",
+  "license": "MIT"
+}

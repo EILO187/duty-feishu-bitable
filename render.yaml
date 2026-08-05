@@ -1,0 +1,19 @@
+﻿services:
+  - type: web
+    name: duty-feishu-bitable
+    runtime: docker
+    plan: free
+    region: oregon
+    envVars:
+      - key: FEISHU_APP_ID
+        sync: false
+      - key: FEISHU_APP_SECRET
+        sync: false
+      - key: BITABLE_APP_TOKEN
+        sync: false
+      - key: TABLE_SIGNUP_ID
+        sync: false
+      - key: TABLE_CONFIG_ID
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
